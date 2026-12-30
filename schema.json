@@ -1,0 +1,71 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "Receipt",
+  "description": "Structured representation of a supermarket receipt for monthly spending analysis.",
+  "type": "object",
+  "required": ["store", "date", "currency", "items", "total", "payments"],
+  "properties": {
+    "store": { "type": "string" },
+    "branch": { "type": "string" },
+    "date": { "type": "string", "format": "date", "description": "YYYY-MM-DD" },
+    "time": { "type": "string", "description": "HH:MM:SS" },
+    "receipt_number": { "type": "string" },
+    "currency": { "type": "string", "default": "EUR" },
+    "items": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "required": ["raw_name", "name", "category", "quantity", "unit", "unit_price", "line_total", "tax_code"],
+        "properties": {
+          "raw_name": { "type": "string", "description": "Exact text printed on the receipt" },
+          "name": { "type": "string", "description": "Decoded, human-readable product name" },
+          "category": { "type": "string" },
+          "quantity": { "type": "number" },
+          "unit": { "type": "string", "enum": ["pcs", "kg", "l"] },
+          "unit_price": { "type": "number" },
+          "line_total": { "type": "number" },
+          "tax_code": { "type": "string", "enum": ["A", "B"] }
+        }
+      }
+    },
+    "tax_breakdown": {
+      "type": "object",
+      "additionalProperties": {
+        "type": "object",
+        "properties": {
+          "rate": { "type": "number" },
+          "net": { "type": "number" },
+          "tax": { "type": "number" },
+          "gross": { "type": "number" }
+        }
+      }
+    },
+    "total": { "type": "number" },
+    "payments": {
+      "type": "object",
+      "properties": {
+        "bonus_used": { "type": "number" },
+        "card_paid": { "type": "number" },
+        "cash_paid": { "type": "number" }
+      }
+    },
+    "loyalty": {
+      "type": "object",
+      "properties": {
+        "program": { "type": "string" },
+        "bonus_earned": { "type": "number" },
+        "bonus_balance_after": { "type": "number" },
+        "coupons": {
+          "type": "array",
+          "items": {
+            "type": "object",
+            "properties": {
+              "description": { "type": "string" },
+              "value": { "type": "number" }
+            }
+          }
+        }
+      }
+    }
+  }
+}

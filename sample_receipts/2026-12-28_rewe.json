@@ -1,0 +1,62 @@
+{
+  "store": "REWE",
+  "branch": "Hochstrasse 23, 44866 Bochum",
+  "date": "2026-12-28",
+  "time": "14:16:58",
+  "receipt_number": "2624",
+  "currency": "EUR",
+  "items": [
+    { "raw_name": "HA-SCHENKEL", "name": "Hähnchenschenkel (Chicken legs)", "category": "Meat & Fish", "quantity": 1, "unit": "pcs", "unit_price": 5.33, "line_total": 5.33, "tax_code": "B" },
+    { "raw_name": "MOZZARELLA LEICH", "name": "Mozzarella leicht (Light mozzarella)", "category": "Dairy & Eggs", "quantity": 3, "unit": "pcs", "unit_price": 0.89, "line_total": 2.67, "tax_code": "B" },
+    { "raw_name": "FRISCHK. KRAEUTE", "name": "Frischkäse Kräuter (Herb cream cheese)", "category": "Dairy & Eggs", "quantity": 2, "unit": "pcs", "unit_price": 1.69, "line_total": 3.38, "tax_code": "B" },
+    { "raw_name": "GRATINKAESE LE.", "name": "Gratinkäse leicht (Light gratin cheese)", "category": "Dairy & Eggs", "quantity": 2, "unit": "pcs", "unit_price": 1.79, "line_total": 3.58, "tax_code": "B" },
+    { "raw_name": "FRUEHSTUECKSBR.6", "name": "Frühstücksbrötchen 6er (Breakfast rolls)", "category": "Bakery", "quantity": 1, "unit": "pcs", "unit_price": 0.59, "line_total": 0.59, "tax_code": "B" },
+    { "raw_name": "RAUECHERLACHS", "name": "Räucherlachs (Smoked salmon)", "category": "Meat & Fish", "quantity": 1, "unit": "pcs", "unit_price": 4.29, "line_total": 4.29, "tax_code": "B" },
+    { "raw_name": "RAEUCHERTOFU", "name": "Räuchertofu (Smoked tofu)", "category": "Plant-Based Protein", "quantity": 4, "unit": "pcs", "unit_price": 1.79, "line_total": 7.16, "tax_code": "B" },
+    { "raw_name": "TOFU NATUR", "name": "Tofu Natur (Plain tofu)", "category": "Plant-Based Protein", "quantity": 2, "unit": "pcs", "unit_price": 1.79, "line_total": 3.58, "tax_code": "B" },
+    { "raw_name": "BANANE", "name": "Bananen (Bananas)", "category": "Produce", "quantity": 0.716, "unit": "kg", "unit_price": 1.29, "line_total": 0.92, "tax_code": "B" },
+    { "raw_name": "BANANE BANDEROLE", "name": "Bananen Banderole (Bananas, banded)", "category": "Produce", "quantity": 0.436, "unit": "kg", "unit_price": 1.29, "line_total": 0.56, "tax_code": "B" },
+    { "raw_name": "TRAUBE HELL KL", "name": "Trauben hell (White grapes)", "category": "Produce", "quantity": 1, "unit": "pcs", "unit_price": 1.89, "line_total": 1.89, "tax_code": "B" },
+    { "raw_name": "AVOCADO VORGER.", "name": "Avocado vorgereift (Ripe avocado)", "category": "Produce", "quantity": 2, "unit": "pcs", "unit_price": 1.19, "line_total": 2.38, "tax_code": "B" },
+    { "raw_name": "SALATGURKE", "name": "Salatgurke (Cucumber)", "category": "Produce", "quantity": 1, "unit": "pcs", "unit_price": 0.79, "line_total": 0.79, "tax_code": "B" },
+    { "raw_name": "ZUCCHINI GRUEN", "name": "Zucchini grün (Green zucchini)", "category": "Produce", "quantity": 0.610, "unit": "kg", "unit_price": 2.49, "line_total": 1.52, "tax_code": "B" },
+    { "raw_name": "PILZ CHAMPIGNON", "name": "Champignons (Button mushrooms)", "category": "Produce", "quantity": 0.432, "unit": "kg", "unit_price": 6.90, "line_total": 2.98, "tax_code": "B" },
+    { "raw_name": "EIER BH M-L", "name": "Eier Bodenhaltung M-L (Barn eggs M-L)", "category": "Dairy & Eggs", "quantity": 1, "unit": "pcs", "unit_price": 2.49, "line_total": 2.49, "tax_code": "B" },
+    { "raw_name": "SPEISEQUARK MAG.", "name": "Speisequark Magerstufe (Low-fat quark)", "category": "Dairy & Eggs", "quantity": 1, "unit": "pcs", "unit_price": 1.19, "line_total": 1.19, "tax_code": "B" },
+    { "raw_name": "HP CREME ERDB", "name": "High-Protein Creme Erdbeere", "category": "Dairy & Eggs", "quantity": 1, "unit": "pcs", "unit_price": 0.89, "line_total": 0.89, "tax_code": "B" },
+    { "raw_name": "HP CREME HIMB", "name": "High-Protein Creme Himbeere", "category": "Dairy & Eggs", "quantity": 2, "unit": "pcs", "unit_price": 0.89, "line_total": 1.78, "tax_code": "B" },
+    { "raw_name": "H-SCHLAGSAHNE", "name": "H-Schlagsahne (UHT whipping cream)", "category": "Dairy & Eggs", "quantity": 1, "unit": "pcs", "unit_price": 0.89, "line_total": 0.89, "tax_code": "B" },
+    { "raw_name": "WILDLACHS MSC", "name": "Wildlachs MSC (Wild salmon)", "category": "Meat & Fish", "quantity": 1, "unit": "pcs", "unit_price": 3.79, "line_total": 3.79, "tax_code": "B" },
+    { "raw_name": "DUMPLING KOREAN", "name": "Korean Dumplings", "category": "Frozen & Ready Meals", "quantity": 1, "unit": "pcs", "unit_price": 3.89, "line_total": 3.89, "tax_code": "B" },
+    { "raw_name": "CRISSCROSS POMM.", "name": "Crisscross Pommes (Waffle fries)", "category": "Frozen & Ready Meals", "quantity": 1, "unit": "pcs", "unit_price": 1.99, "line_total": 1.99, "tax_code": "B" },
+    { "raw_name": "WEIZENMEHL T 405", "name": "Weizenmehl Type 405 (Wheat flour)", "category": "Pantry", "quantity": 1, "unit": "pcs", "unit_price": 0.99, "line_total": 0.99, "tax_code": "B" },
+    { "raw_name": "SPAGHETTI", "name": "Spaghetti", "category": "Pantry", "quantity": 1, "unit": "pcs", "unit_price": 0.59, "line_total": 0.59, "tax_code": "B" },
+    { "raw_name": "DEM. RAMEN SPICY", "name": "Ramen Spicy", "category": "Pantry", "quantity": 2, "unit": "pcs", "unit_price": 0.69, "line_total": 1.38, "tax_code": "B" },
+    { "raw_name": "BASILIKUM", "name": "Basilikum (Basil)", "category": "Produce", "quantity": 1, "unit": "pcs", "unit_price": 0.75, "line_total": 0.75, "tax_code": "B" },
+    { "raw_name": "TOMATENMARK", "name": "Tomatenmark (Tomato paste)", "category": "Pantry", "quantity": 1, "unit": "pcs", "unit_price": 0.89, "line_total": 0.89, "tax_code": "B" },
+    { "raw_name": "PFEFFERMINZTEE", "name": "Pfefferminztee (Peppermint tea)", "category": "Beverages & Tea", "quantity": 1, "unit": "pcs", "unit_price": 0.89, "line_total": 0.89, "tax_code": "B" },
+    { "raw_name": "TODAY ZC FRISCHE", "name": "Today Zahncreme Frische (Toothpaste)", "category": "Household & Personal Care", "quantity": 2, "unit": "pcs", "unit_price": 0.55, "line_total": 1.10, "tax_code": "A" },
+    { "raw_name": "MILDE SEIFE", "name": "Milde Seife (Mild soap)", "category": "Household & Personal Care", "quantity": 2, "unit": "pcs", "unit_price": 0.99, "line_total": 1.98, "tax_code": "A" },
+    { "raw_name": "MUELLBEUTEL", "name": "Müllbeutel (Trash bags)", "category": "Household & Personal Care", "quantity": 1, "unit": "pcs", "unit_price": 0.99, "line_total": 0.99, "tax_code": "A" }
+  ],
+  "tax_breakdown": {
+    "A": { "rate": 0.19, "net": 3.42, "tax": 0.65, "gross": 4.07 },
+    "B": { "rate": 0.07, "net": 59.83, "tax": 4.19, "gross": 64.02 }
+  },
+  "total": 68.09,
+  "payments": {
+    "bonus_used": 6.41,
+    "card_paid": 61.68,
+    "cash_paid": 0.0
+  },
+  "loyalty": {
+    "program": "REWE Bonus",
+    "bonus_earned": 5.24,
+    "bonus_balance_after": 5.24,
+    "coupons": [
+      { "description": "5,00 EUR auf einen Einkauf", "value": 5.00 },
+      { "description": "10% auf Seifen", "value": 0.20 },
+      { "description": "5% auf Gurken", "value": 0.04 }
+    ]
+  }
+}
